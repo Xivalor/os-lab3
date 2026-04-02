@@ -1,0 +1,11 @@
+# Папка сборщика Visual Studio
+out/
+.vs/
+
+# Папка со скачанным Google Test (на гитхабе её хранить не нужно)
+googletest-main/
+
+# Пользовательские настройки и логи
+*.user
+*.log
+.runsettings
